@@ -1,0 +1,12 @@
+{
+  "name": "c01lecctor-landing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static landing page for auto photo and video portfolio",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
